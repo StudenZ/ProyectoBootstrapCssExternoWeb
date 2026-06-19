@@ -28,94 +28,62 @@
 }
 
 /* ============================================================
-   BLOQUE 2: CATÁLOGO EN GRID & TARGETAS EN FLEXBOX
-   Distribución del menú usando Grid, y alineación interna con Flexbox.
+   BLOQUE 2: CATÁLOGO RESPONSIVO (TARJETAS PERSONALIZADAS)
+   Estilos específicos para anular y extender componentes de Bootstrap.
    ============================================================ */
-#menu-lista {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-  gap: 30px;
+#menu-lista-seccion {
   padding: 20px 0 40px 0;
 }
 
-#menu-lista article.tarjeta {
-  background: linear-gradient(180deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%);
-  border: 1px solid var(--border-color);
-  border-radius: var(--border-radius-md);
-  padding: 20px;
-  display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+.tarjeta-menu {
+  background: linear-gradient(180deg, var(--bg-tertiary) 0%, var(--bg-secondary) 100%) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--border-radius-md) !important;
   transition: all var(--transition-normal);
   position: relative;
   overflow: hidden;
 }
 
-#menu-lista article.tarjeta:hover {
+.tarjeta-menu:hover {
   transform: translateY(-5px);
-  border-color: var(--accent-primary);
+  border-color: var(--accent-primary) !important;
+  box-shadow: var(--shadow-glow) !important;
+}
+
+.tarjeta-menu .img-producto {
+  height: 200px;
+  object-fit: cover;
+  border-radius: var(--border-radius-sm) var(--border-radius-sm) 0 0;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.btn-orange {
+  background-color: var(--accent-primary) !important;
+  color: var(--text-primary) !important;
+  font-weight: 600;
+  border: none !important;
+  transition: all var(--transition-fast) !important;
+}
+
+.btn-orange:hover {
+  background-color: var(--accent-secondary) !important;
+  transform: translateY(-1px);
   box-shadow: var(--shadow-glow);
 }
 
-#menu-lista article.tarjeta img {
-  width: 100%;
-  height: 200px;
-  object-fit: cover;
-  border-radius: var(--border-radius-sm);
-  border: 1px solid var(--border-color);
-  margin-bottom: 15px;
-}
-
-#menu-lista article.tarjeta .contenido {
-  display: flex;
-  flex-direction: column;
-  gap: 8px;
-  flex-grow: 1;
-}
-
-#menu-lista article.tarjeta h3 {
-  font-size: 1.3rem;
-  color: var(--text-primary);
-  text-align: left;
-  margin: 0;
-}
-
-#menu-lista article.tarjeta p {
-  font-size: 0.9rem;
-  color: var(--text-secondary);
-  margin: 0;
-}
-
-#menu-lista article.tarjeta .compra-fila {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-top: 15px;
-  padding-top: 15px;
-  border-top: 1px dashed var(--border-color);
-}
-
-#menu-lista article.tarjeta .precio {
-  font-size: 1.25rem;
-  font-weight: 700;
-  color: var(--accent-secondary);
-}
-
-#menu-lista article.tarjeta .btn-comprar {
-  background-color: var(--accent-primary);
-  color: var(--text-primary);
-  padding: 8px 16px;
-  border-radius: var(--border-radius-sm);
-  font-size: 0.9rem;
+.btn-outline-orange {
+  border-color: var(--accent-primary) !important;
+  color: var(--accent-primary) !important;
   font-weight: 600;
-  transition: all var(--transition-fast);
+  transition: all var(--transition-fast) !important;
 }
 
-#menu-lista article.tarjeta .btn-comprar:hover {
-  background-color: var(--accent-secondary);
-  color: var(--bg-primary);
-  transform: translateY(-1px);
+.btn-outline-orange:hover {
+  background-color: var(--accent-primary) !important;
+  color: var(--text-primary) !important;
+  box-shadow: var(--shadow-glow);
 }
+
 
 /* ============================================================
    BLOQUE 3: TABLA DE DATOS Y EXTRAS
@@ -140,55 +108,42 @@
   border: 1px solid var(--border-color);
 }
 
-#menu-comparativa table {
-  width: 100%;
-  margin: 0;
-  border: none;
-}
-
-#menu-comparativa th {
-  background-color: var(--bg-tertiary);
-  color: var(--text-primary);
-  border-bottom: 2px solid var(--accent-primary);
-}
-
 #menu-comparativa td {
   vertical-align: middle;
 }
 
-#menu-comparativa td img {
+.table-orange th {
+  background-color: var(--bg-tertiary) !important;
+  color: var(--text-primary) !important;
+  border-bottom: 2px solid var(--accent-primary) !important;
+}
+
+.img-tabla {
   border-radius: var(--border-radius-sm);
   object-fit: cover;
   border: 1px solid var(--border-color);
 }
 
-#menu-comparativa progress {
-  width: 120px;
-  height: 12px;
-  border-radius: 6px;
-  overflow: hidden;
-  background-color: var(--bg-tertiary);
-  border: 1px solid var(--border-color);
+.bg-orange {
+  background-color: var(--accent-primary) !important;
 }
 
-#menu-comparativa progress::-webkit-progress-bar {
-  background-color: var(--bg-tertiary);
+/* Sección de opiniones */
+.opiniones-contenedor {
+  background-color: var(--bg-secondary);
 }
 
-#menu-comparativa progress::-webkit-progress-value {
-  background-color: var(--accent-primary);
+.testimonial-card {
+  background-color: var(--bg-tertiary) !important;
+  border: 1px solid var(--border-color) !important;
+  border-radius: var(--border-radius-md) !important;
+  transition: all var(--transition-fast) !important;
 }
 
-/* Fila especial de iframe */
-.fila-iframe h3 {
-  color: var(--accent-secondary);
-  margin-bottom: 15px;
+.testimonial-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--accent-primary) !important;
+  box-shadow: var(--shadow-glow);
 }
 
-.fila-iframe iframe {
-  width: 100%;
-  height: 300px;
-  border: 1px solid var(--border-color);
-  border-radius: var(--border-radius-md);
-  background-color: var(--bg-tertiary);
-}
+

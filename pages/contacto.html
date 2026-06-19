@@ -9,6 +9,8 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
     />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+      integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous" />
     <link rel="stylesheet" href="../css/general.css" />
     <link rel="stylesheet" href="../css/contacto.css" />
   </head>
@@ -19,38 +21,31 @@
         <ul>
           <li>
             <a href="../index.html" title="Ir a la página de inicio">
-              <i class="fa-solid fa-house"></i>Inicio</a
-            >
+              <i class="fa-solid fa-house"></i>Inicio</a>
           </li>
           <li>
             <a href="nosotros.html" title="Conocer más sobre DarkKitchen">
-              <i class="fa-regular fa-id-badge"></i>Nosotros</a
-            >
+              <i class="fa-regular fa-id-badge"></i>Nosotros</a>
           </li>
           <li>
             <a href="servicios.html" title="Ver el menú de hamburguesas">
-              <i class="fa-solid fa-bowl-food"></i>Servicios</a
-            >
+              <i class="fa-solid fa-bowl-food"></i>Servicios</a>
           </li>
           <li>
             <a href="galeria.html" title="Ver galería y promociones de DarkKitchen">
-              <i class="fa-solid fa-tags"></i>Galería</a
-            >
+              <i class="fa-solid fa-tags"></i>Galería</a>
           </li>
           <li>
             <a href="buscar.html" title="Buscar y filtrar hamburguesas">
-              <i class="fa-solid fa-magnifying-glass"></i>Buscar</a
-            >
+              <i class="fa-solid fa-magnifying-glass"></i>Buscar</a>
           </li>
           <li>
             <a href="contacto.html" class="active" title="Completar el formulario de pedido">
-              <i class="fa-solid fa-boxes-packing"></i>Pedir Ahora</a
-            >
+              <i class="fa-solid fa-boxes-packing"></i>Pedir Ahora</a>
           </li>
           <li>
             <a href="login.html" title="Iniciar sesión en tu cuenta">
-              <i class="fa-solid fa-user"></i>Iniciar Sesión</a
-            >
+              <i class="fa-solid fa-user"></i>Iniciar Sesión</a>
           </li>
         </ul>
       </nav>
@@ -58,6 +53,13 @@
 
     <main>
       <section id="seccion-pedido" title="Formulario para hacer un pedido en DarkKitchen">
+        <!-- Bootstrap Alert Component -->
+        <div class="alert alert-orange alert-dismissible fade show text-center border-0 mb-4" role="alert" title="Promoción de Envío Gratis">
+          <i class="fa-solid fa-fire me-2 text-warning"></i>
+          <strong>¡Envío Gratis!</strong> En pedidos mayores a $250.00 usando el cupón <span class="badge bg-warning text-dark">DARK10</span>.
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+
         <h2>Completa tu Pedido</h2>
         <form class="formulario-contacto" action="#" method="POST">
           <fieldset>
@@ -70,6 +72,7 @@
                   type="text"
                   id="nombre"
                   name="nombre"
+                  class="form-control text-white bg-dark border-secondary"
                   placeholder="Juan Pérez"
                   title="Escribe tu nombre completo"
                   required
@@ -82,6 +85,7 @@
                   type="tel"
                   id="telefono"
                   name="telefono"
+                  class="form-control text-white bg-dark border-secondary"
                   placeholder="555-1234-567"
                   title="Escribe tu número de teléfono"
                   required
@@ -99,6 +103,7 @@
                 <select
                   id="platillo"
                   name="platillo"
+                  class="form-select text-white bg-dark border-secondary"
                   title="Selecciona la hamburguesa que deseas pedir"
                   required
                 >
@@ -117,6 +122,7 @@
                   type="number"
                   id="cantidad"
                   name="cantidad"
+                  class="form-control text-white bg-dark border-secondary"
                   min="1"
                   max="10"
                   value="1"
@@ -126,7 +132,7 @@
               </div>
             </div>
 
-            <div style="margin-bottom: 20px;">
+            <div class="mb-4">
               <label>Extras y Adicionales:</label>
               <div class="opciones-flex">
                 <label class="opcion-item">
@@ -191,22 +197,24 @@
                   type="time"
                   id="hora_entrega"
                   name="hora_entrega"
+                  class="form-control text-white bg-dark border-secondary"
                   title="Selecciona una hora de entrega opcional"
                 />
               </div>
             </div>
 
-            <div style="margin-bottom: 20px;">
+            <div class="mb-4">
               <label for="instrucciones">Instrucciones Especiales (Opcional):</label>
               <textarea
                 id="instrucciones"
                 name="instrucciones"
+                class="form-control text-white bg-dark border-secondary"
                 placeholder="Ej: Sin cebolla, extra aderezo..."
                 title="Escribe instrucciones especiales para tu pedido"
               ></textarea>
             </div>
 
-            <div>
+            <div class="mb-3">
               <label for="ubicacion">Ubicación de la Cocina:</label>
               <a
                 id="ubicacion"
@@ -244,5 +252,10 @@
         <a href="contacto.html" title="Pedir ahora"><i class="fa-solid fa-cart-shopping"></i></a>
       </div>
     </footer>
+
+    <!-- Bootstrap Bundle with Popper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+      crossorigin="anonymous"></script>
   </body>
 </html>

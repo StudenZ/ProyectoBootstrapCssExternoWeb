@@ -5,7 +5,7 @@
 #galeria-presentacion {
   text-align: center;
   background: radial-gradient(circle, rgba(58, 28, 0, 0.9) 0%, rgba(10, 11, 14, 0.95) 80%),
-              url('../img/burger-bg.jpg') center/cover no-repeat;
+    url('../img/burger-bg.jpg') center/cover no-repeat;
   padding: 60px 20px;
   border-radius: var(--border-radius-lg);
   border: 1px dashed var(--accent-primary);
@@ -16,7 +16,7 @@
 #galeria-presentacion h1 {
   color: var(--accent-secondary);
   font-size: 3rem;
-  text-shadow: 2px 2px 8px rgba(0,0,0,0.8);
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.8);
 }
 
 #galeria-presentacion p {
@@ -41,9 +41,17 @@
 }
 
 @keyframes pulso {
-  0% { transform: scale(1); }
-  50% { transform: scale(1.05); }
-  100% { transform: scale(1); }
+  0% {
+    transform: scale(1);
+  }
+
+  50% {
+    transform: scale(1.05);
+  }
+
+  100% {
+    transform: scale(1);
+  }
 }
 
 /* ============================================================
@@ -78,7 +86,10 @@
 /* Capa de texto sobrepuesta */
 .galeria-overlay {
   position: absolute;
-  top: 0; left: 0; right: 0; bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
   background: linear-gradient(to top, rgba(10, 11, 14, 0.95) 0%, rgba(10, 11, 14, 0.5) 60%, transparent 100%);
   padding: 24px;
   display: flex;
@@ -93,7 +104,7 @@
   font-size: 1.5rem;
   color: var(--text-primary);
   margin-bottom: 6px;
-  text-shadow: 1px 1px 3px rgba(0,0,0,0.8);
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.8);
 }
 
 .galeria-overlay p {
@@ -164,6 +175,7 @@
 
   .item-alto {
     grid-row: span 2;
-    height: 664px; /* Ajuste automático para encajar con el gap */
+    height: 664px;
+    /* Ajuste automático para encajar con el gap */
   }
 }

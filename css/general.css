@@ -351,49 +351,7 @@ footer .social-icons a:hover {
   color: var(--accent-primary);
 }
 
-/* ============================================================
-   BLOQUE 9: ESTILOS INTEGRADOS (NOSOTROS)
-   Copias integradas de nosotros.css para mantener estructura limpia.
-   ============================================================ */
-#nosotros-historia {
-  border-left: 4px solid var(--accent-primary);
-  box-shadow: var(--shadow-md);
-}
-
-#nosotros-historia h1 {
-  border-bottom: 1px solid var(--border-color);
-  padding-bottom: 15px;
-}
-
-#nosotros-historia progress {
-  width: 100%;
-  height: 20px;
-  border-radius: var(--border-radius-sm);
-  background-color: var(--bg-tertiary);
-  border: 1px solid var(--border-color);
-  overflow: hidden;
-}
-
-#nosotros-historia progress::-webkit-progress-bar {
-  background-color: var(--bg-tertiary);
-}
-
-#nosotros-historia progress::-webkit-progress-value {
-  background-color: var(--accent-primary);
-}
-
-#nosotros-historia span {
-  font-weight: 700;
-  color: var(--accent-secondary);
-}
-
-.nota {
-  background-color: rgba(255, 255, 255, 0.02);
-  border-left: 3px solid var(--accent-secondary);
-  padding: 20px;
-  border-radius: var(--border-radius-sm);
-  margin-bottom: 25px;
-}
+/* Bloque 9 removido: Estilos específicos de Nosotros migrados a css/nosotros.css */
 
 /* ============================================================
    BLOQUE 10: ESTILOS INTEGRADOS (LOGIN & REGISTRO)
@@ -433,3 +391,54 @@ footer .social-icons a:hover {
   width: auto;
   margin-right: 8px;
 }
+
+.label-check {
+  display: flex !important;
+  align-items: center !important;
+  cursor: pointer !important;
+  gap: 8px !important;
+  font-size: 0.95rem;
+  color: var(--text-secondary);
+  user-select: none;
+}
+
+.label-check input[type="checkbox"] {
+  width: 18px !important;
+  height: 18px !important;
+  accent-color: var(--accent-primary);
+}
+
+/* ============================================================
+   BLOQUE 11: OVERRIDES DE COMPONENTES BOOTSTRAP GLOBALES
+   Alineación de elementos interactivos de Bootstrap con el tema oscuro/naranja.
+   ============================================================ */
+.nav-tabs .nav-link {
+  border: 1px solid transparent !important;
+  border-radius: var(--border-radius-sm) var(--border-radius-sm) 0 0 !important;
+  color: var(--text-secondary) !important;
+  transition: all var(--transition-fast);
+}
+
+.nav-tabs .nav-link.active {
+  background-color: var(--bg-secondary) !important;
+  border-color: var(--border-color) var(--border-color) transparent !important;
+  color: var(--accent-primary) !important;
+  font-weight: 600;
+}
+
+.nav-tabs .nav-link:hover:not(.active) {
+  color: var(--text-primary) !important;
+  background-color: rgba(255, 85, 0, 0.05) !important;
+}
+
+.modal-content {
+  box-shadow: var(--shadow-lg);
+  border-radius: var(--border-radius-md) !important;
+}
+
+.alert-orange {
+  background-color: var(--bg-secondary) !important;
+  border-left: 4px solid var(--accent-primary) !important;
+  color: var(--text-primary) !important;
+}
+

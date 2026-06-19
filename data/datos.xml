@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<productos>
+    <producto>
+        <id>1</id>
+        <nombre>Classic Smash</nombre>
+        <descripcion>Dos piezas de 100g de carne de res fresca, doble queso americano fundido, pepinillos, cebolla en cuadritos y aderezo especial en pan brioche tostado.</descripcion>
+        <precio>150.00</precio>
+        <stock>12</stock>
+        <imagen>img/burger1.jpg</imagen>
+        <categoria>Hamburguesas</categoria>
+        <popularidad>90</popularidad>
+    </producto>
+    <producto>
+        <id>2</id>
+        <nombre>Bacon BBQ</nombre>
+        <descripcion>Medio kilo de sabor. Carne gruesa, tocino ahumado grueso, aros de cebolla empanizados, queso cheddar y nuestra salsa BBQ casera.</descripcion>
+        <precio>180.00</precio>
+        <stock>8</stock>
+        <imagen>img/burger2.jpg</imagen>
+        <categoria>Hamburguesas</categoria>
+        <popularidad>85</popularidad>
+    </producto>
+    <producto>
+        <id>3</id>
+        <nombre>Monster Double</nombre>
+        <descripcion>Solo para valientes. Cuatro carnes smash, cuatro rebanadas de queso, tocino, salchicha asada y aderezo picante habanero.</descripcion>
+        <precio>220.00</precio>
+        <stock>5</stock>
+        <imagen>img/burger3.jpg</imagen>
+        <categoria>Hamburguesas</categoria>
+        <popularidad>75</popularidad>
+    </producto>
+    <producto>
+        <id>4</id>
+        <nombre>Dark Fries</nombre>
+        <descripcion>Generosa porción de papas fritas sazonadas con nuestro polvo mágico, bañadas en salsa de queso cheddar y trozos de tocino crujiente.</descripcion>
+        <precio>80.00</precio>
+        <stock>20</stock>
+        <imagen>img/fries.jpg</imagen>
+        <categoria>Acompañamientos</categoria>
+        <popularidad>70</popularidad>
+    </producto>
+</productos>

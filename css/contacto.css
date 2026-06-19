@@ -142,3 +142,26 @@
   display: inline-block;
   margin-bottom: 5px;
 }
+
+/* ============================================================
+   BLOQUE 4: CUSTOM BOOTSTRAP OVERRIDES (ALERTS, INPUTS)
+   ============================================================ */
+.alert-orange {
+  background-color: var(--bg-tertiary) !important;
+  border-left: 4px solid var(--accent-primary) !important;
+  color: var(--text-primary) !important;
+}
+
+.formulario-contacto .form-control,
+.formulario-contacto .form-select {
+  background-color: var(--bg-tertiary) !important;
+  border: 1px solid var(--border-color) !important;
+  color: var(--text-primary) !important;
+}
+
+.formulario-contacto .form-control:focus,
+.formulario-contacto .form-select:focus {
+  border-color: var(--accent-primary) !important;
+  box-shadow: 0 0 0 3px rgba(255, 85, 0, 0.2) !important;
+}
+
